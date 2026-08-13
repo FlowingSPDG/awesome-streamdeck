@@ -13,8 +13,10 @@ Software falls into two stacks that do not mix. Only one USB host can own a deck
 - [USB HID](#usb-hid)
   - [Protocol](#protocol)
   - [Libraries](#libraries)
-  - [Bitfocus Companion](#bitfocus-companion)
   - [Applications](#applications)
+- [Companion related](#companion-related)
+  - [Companion](#companion)
+  - [Related products](#related-products)
 - [Stream Deck app plugins](#stream-deck-app-plugins)
   - [Plugin SDKs](#plugin-sdks)
   - [Plugins](#plugins)
@@ -85,22 +87,9 @@ Talk to the hardware directly. The official Stream Deck app must not be using th
 
 - [drepper/streamdeckpp](https://github.com/drepper/streamdeckpp) - C++ HID wrapper with ImageMagick rendering.
 
-### Bitfocus Companion
-
-The production-standard USB HID host for broadcast and live events. Companion opens Stream Deck hardware itself (including Network Dock / Studio) and talks to mixers, playback, and lighting through modules. It is not a Stream Deck app plugin.
-
-- [bitfocus/companion](https://github.com/bitfocus/companion) - Open-source shotbox. Stream Deck, Network Dock, Studio, virtual surfaces, and hundreds of device modules.
-- [Companion user guide](https://companion.free/) - Installation, surfaces, buttons, and module usage.
-- [bitfocus/companion-satellite](https://github.com/bitfocus/companion-satellite) - Lightweight agent that attaches local Stream Decks to a remote Companion instance over TCP 16622.
-- [bitfocus/companion-pi](https://github.com/bitfocus/companion-pi) - Raspberry Pi image / packaging for running Companion on Pi hardware.
-- [bitfocus/companion-surface-elgato-stream-deck](https://github.com/bitfocus/companion-surface-elgato-stream-deck) - Stream Deck surface plugin; useful HID / CORA reference.
-- [companion-module-base](https://github.com/bitfocus/companion-module-base) - API for writing Companion connection modules (`@companion-module/base`).
-- [companion-module-template-ts](https://github.com/bitfocus/companion-module-template-ts) - TypeScript template for a new Companion module.
-- [Companion module development](https://companion.free/for-developers/module-development/home) - Official guide for module authors.
-
 ### Applications
 
-Other hosts that open the device themselves. Do not run these alongside the official Stream Deck app (or Companion) on the same deck.
+Hosts that open the device themselves. Do not run these alongside the official Stream Deck app (or Companion / Buttons) on the same deck.
 
 - [StreamController](https://github.com/StreamController/StreamController) - Linux app with a plugin store, built on python-elgato-streamdeck.
 - [nekename/OpenDeck](https://github.com/nekename/OpenDeck) - Cross-platform HID host that can also run many official Stream Deck SDK plugins.
@@ -109,6 +98,34 @@ Other hosts that open the device themselves. Do not run these alongside the offi
 - [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml) - YAML + Jinja2 Home Assistant front-end over HID.
 - [tangentaudio/deckard](https://github.com/tangentaudio/deckard) - Stream Deck as a LinuxCNC HAL panel.
 - [streamdeck-linux-gui](https://github.com/streamdeck-linux-gui/streamdeck-linux-gui) - Historical Linux GUI. Sunset; maintainers recommend StreamController or OpenDeck.
+
+## Companion related
+
+Bitfocus Companion is the usual USB HID host in broadcast and live events. It opens Stream Deck hardware itself (including Network Dock / Studio). Companion modules talk to mixers, playback, and lighting; they are not Stream Deck app plugins.
+
+Buttons, Listener, and the Marketplace plugin share that ecosystem. Buttons is commercial; Companion stays open source.
+
+### Companion
+
+- [bitfocus/companion](https://github.com/bitfocus/companion) - Open-source shotbox. Stream Deck, Network Dock, Studio, virtual surfaces, and hundreds of device modules.
+- [Companion product page](https://bitfocus.io/companion) - Downloads and overview.
+- [Companion user guide](https://companion.free/) - Installation, surfaces, buttons, and module usage.
+- [bitfocus/companion-satellite](https://github.com/bitfocus/companion-satellite) - Lightweight agent that attaches local Stream Decks to a remote Companion instance over TCP 16622.
+- [bitfocus/companion-pi](https://github.com/bitfocus/companion-pi) - Raspberry Pi image / packaging for running Companion on Pi hardware.
+- [bitfocus/companion-surface-elgato-stream-deck](https://github.com/bitfocus/companion-surface-elgato-stream-deck) - Stream Deck surface module; useful HID / CORA reference.
+- [Companion connections](https://bitfocus.io/connections) - Catalog of 700+ device and software modules shared with Buttons.
+- [companion-module-base](https://github.com/bitfocus/companion-module-base) - API for writing Companion connection modules (`@companion-module/base`).
+- [companion-module-template-ts](https://github.com/bitfocus/companion-module-template-ts) - TypeScript template for a new Companion module.
+- [Companion module development](https://companion.free/for-developers/module-development/home) - Official guide for module authors.
+
+### Related products
+
+- [Bitfocus Buttons](https://bitfocus.io/buttons) - Commercial unified control software. Drives the full Stream Deck lineup (including Studio) and shares Companion’s connection catalog.
+- [Bitfocus Listener](https://support.bitfocus.io/hc/en-us/articles/35257549885458-Bitfocus-Listener-Quick-Start) - Agent that lets Companion or Buttons remote-control a Mac or Windows machine.
+- [companion-module-bitfocusas-listener](https://github.com/bitfocus/companion-module-bitfocusas-listener) - Companion / Buttons connection module for Listener.
+- [Bitfocus Companion Plugin](https://marketplace.elgato.com/product/companion-button-a7db5477-c76c-49b1-bce1-b6039f2d41d2) - Official Stream Deck app plugin that maps Companion buttons while the Elgato app owns USB (Satellite API).
+- [josephdadams/screendeck](https://github.com/josephdadams/screendeck) - On-screen keypad that talks to Companion over TCP.
+- [bitfocus on GitHub](https://github.com/bitfocus) - Companion, Satellite, surface modules, and 700+ connection module repos.
 
 ## Stream Deck app plugins
 
@@ -162,7 +179,6 @@ Not Elgato. Protocols usually differ from Stream Deck HID.
 - [MiraBox Stream Dock](https://mirabox.net/) - LCD macro pads. Companion has a Stream Dock surface. Plugin SDK: [MiraboxSpace/StreamDock-Plugin-SDK](https://github.com/MiraboxSpace/StreamDock-Plugin-SDK).
 - [python-elgato-streamdeck#155](https://github.com/abcminiuser/python-elgato-streamdeck/issues/155) - Tracking thread for FHOOU / MiraBox / Ajazz-style knockoffs (not drop-in HID compatible).
 - [Macro Deck](https://github.com/Macro-Deck-App/Macro-Deck) - Open-source macro pad using phones, tablets, or a web client instead of Elgato hardware.
-- [josephdadams/screendeck](https://github.com/josephdadams/screendeck) - On-screen keypad that talks to Companion over TCP.
 
 ## Community
 

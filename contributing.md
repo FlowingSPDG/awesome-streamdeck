@@ -9,6 +9,8 @@ Put each item in the stack it actually uses:
 
 A host that opens HID and *also* loads official plugins (OpenDeck, integratedeck) belongs under USB HID applications.
 
+Bitfocus Companion, Satellite, Buttons, Listener, and the Companion Marketplace plugin belong under Companion related, even when one of them is technically a Stream Deck app plugin.
+
 ## Adding an item
 
 1. Open a pull request that adds the entry to the appropriate section of `README.md`.
