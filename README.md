@@ -137,6 +137,7 @@ The official app owns USB. Plugins never open HID; they register over WebSocket 
 - [elgatosf/streamdeck-plugin-template](https://github.com/elgatosf/streamdeck-plugin-template) - Legacy JavaScript plugin starter. Prefer the TypeScript SDK for new work.
 - [elgatosf/streamdeck-javascript-sdk](https://github.com/elgatosf/streamdeck-javascript-sdk) - Legacy JavaScript plugin library. Superseded by `@elgato/streamdeck`.
 - [BarRaider/streamdeck-tools](https://github.com/BarRaider/streamdeck-tools) - C# wrapper around the plugin protocol, with helpers, NLog, and a Visual Studio template.
+- [BarRaider/streamdeck-easypi-v2](https://github.com/BarRaider/streamdeck-easypi-v2) - Property Inspector helper that syncs HTML fields with plugin settings (`sdtools.common.js`).
 - [TyrenDe/streamdeck-client-csharp](https://github.com/TyrenDe/streamdeck-client-csharp) - Early C# WebSocket client; merged into streamdeck-tools.
 - [FritzAndFriends/StreamDeckToolkit](https://github.com/FritzAndFriends/StreamDeckToolkit) - .NET plugin template (`dotnet new streamdeck-plugin`).
 - [mdonoughe/streamdeck-rs](https://github.com/mdonoughe/streamdeck-rs) - Rust plugin SDK (registration args and WebSocket), not a HID driver.
@@ -145,6 +146,9 @@ The official app owns USB. Plugins never open HID; they register over WebSocket 
 ### Plugins
 
 - [elgatosf/streamdeck-plugin-samples](https://github.com/elgatosf/streamdeck-plugin-samples) - Official samples for keys, dials, layouts, i18n, and profiles.
+- [MikanseiLaboratory/streamdeck-atem-rs](https://github.com/MikanseiLaboratory/streamdeck-atem-rs) - Cross-platform Rust plugin for Blackmagic ATEM (cut, auto, program/preview, fade to black).
+- [FlowingSPDG/streamdeck-newtek](https://github.com/FlowingSPDG/streamdeck-newtek) - Native plugin for NewTek TriCaster, 3Play, and VMC1.
+- [FlowingSPDG/streamdeck-advanced-http](https://github.com/FlowingSPDG/streamdeck-advanced-http) - HTTP client plugin with press/release URLs, Basic auth, and Stream Deck + dial actions.
 - [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) - Live Home Assistant entity state on keys and encoders.
 - [BarRaider OBS Tools](https://barraider.com/obs.html) - Advanced OBS control from the Stream Deck app.
 - [BarRaider plugins](https://barraider.com/) - Large set of Marketplace plugins (WinTools, text, audio, and more).
