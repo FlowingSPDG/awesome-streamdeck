@@ -152,6 +152,7 @@ The official app owns USB. Plugins never open HID; they register over WebSocket 
 - [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) - Live Home Assistant entity state on keys and encoders.
 - [BarRaider OBS Tools](https://barraider.com/obs.html) - Advanced OBS control from the Stream Deck app.
 - [BarRaider plugins](https://barraider.com/) - Large set of Marketplace plugins (WinTools, text, audio, and more).
+- [VibeDeck](https://getvibedeck.com/) - Local Stream Deck plugin for 16 AI coding agents (Claude Code, Codex, Cursor, OpenCode, Copilot CLI, and more) on macOS and Windows with live session keys, local hook approvals, usage limits, and WSL/SSH support.
 
 ## Hardware and firmware
 
